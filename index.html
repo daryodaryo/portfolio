@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="site-header">
+    <a href="#home" id="site-name" class="brand"></a>
+    <button id="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <nav id="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button id="theme-toggle" aria-label="Switch theme">Dark mode</button>
+  </header>
+
+  <main>
+    <p id="status" role="status">Loading portfolio...</p>
+
+    <section id="home"></section>
+    <section id="about"></section>
+    <section id="skills"></section>
+    <section id="projects"></section>
+    <section id="education"></section>
+    <section id="contact"></section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <button id="back-to-top" aria-label="Back to top" hidden>↑</button>
+
+</head>
+
+<script src="js/script.js"></script>
+</body>
+</html>

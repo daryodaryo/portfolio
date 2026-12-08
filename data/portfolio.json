@@ -1,0 +1,53 @@
+{
+  "personalInfo": {
+    "name": "Darryl V. Betonio",
+    "role": "3rd Year BSIT Student",
+    "tagline": "Hello, World!",
+    "profileImage": "images/profile.png",
+    "profileAlt": "Photo of Your Full Name",
+    "ctaText": "View My Projects",
+    "ctaLink": "#projects",
+    "about": "Hi, I'm Darryl, a third-year BSIT student who loves learning new ideas and exploring technology. I am eager to improve my skills, gain experience, and grow as a future IT professional.",
+    "email": "darryl.betonio@carsu.edu.ph"
+  },
+  "socialLinks": [
+    { "label": "GitHub", "url": "https://github.com/daryodaryo" },
+    { "label": "Facebook", "url": "https://www.facebook.com/darryl.betonio" }
+  ],
+  "skills": [
+    { "category": "Frontend", "items": ["HTML", "CSS", "JavaScript"] },
+    { "category": "Backend", "items": ["Node.js", "NestJS", "PostgreSQL"] },
+    { "category": "Tools", "items": ["Cluade", "GitHub", "VS Code"] }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "program": "Bachelor of Science in Information Technology",
+      "years": "Enrolled(2026-2027)",
+      "description": "Studying information technology, with hands-on projects in web development, databases, and backend systems."
+    }
+  ],
+  "projects": [
+    {
+      "title": "NRCP Homepage Recreation",
+      "description": "What it is and what you did.",
+      "image": "images/project1.png",
+      "imageAlt": "Screenshot of Project One",
+      "technologies": ["HTML", "CSS", "JavaScript"]
+    },
+    {
+      "title": "Personal Portpolio Using Nuxt",
+      "description": "What it is and what you did.",
+      "image": "images/project2.png",
+      "imageAlt": "Screenshot of Project Two",
+      "technologies": ["Nuxt", "Tailwind"]
+    },
+    {
+      "title": "Cinema Reservation Service",
+      "description": "What it is and what you did.",
+      "image": "images/project3.png",
+      "imageAlt": "Screenshot of Project Three",
+      "technologies": ["Java", "PostgreSQL"]
+    }
+  ]
+}
