@@ -43,19 +43,11 @@
       "technologies": ["Nuxt", "Tailwind"]
     },
     {
-      "title": "Cinema Reservation Service",
-      "description": "A cinema reservation service built with Java and PostgreSQL for managing movie seat bookings.",
-      "image": "images/project3.png",
-      "imageAlt": "Screenshot of Project Three",
-      "technologies": ["Java", "PostgreSQL"]
-    }
-
-    {
-     "title": "Sample Added Project",
-     "description": "A project added directly through the JSON file.",
-     "image": "images/project1.png",
-     "imageAlt": "Screenshot of the sample project",
-     "technologies": ["Python"]
+       "title": "Sample Added Project",
+       "description": "A project added directly through the JSON file.",
+       "image": "images/project1.png",
+       "imageAlt": "Screenshot of the sample project",
+       "technologies": ["Python"]
 }
 
   ]
