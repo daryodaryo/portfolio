@@ -30,5 +30,5 @@ the page dynamically, so adding a new project only requires editing the JSON.
 - Responsive layout for desktop, tablet, and mobile
 
 ## Links
-- GitHub Repository: ttps://github.com/yourusername/lastname-firstname-portfolio](https://github.com/daryodaryo/portfolio
-- Live Site: https://yourusername.github.io/lastname-firstname-portfolio/](https://daryodaryo.github.io/portfolio/
+- GitHub Repository: https://github.com/daryodaryo/portfolio
+- Live Site: https://daryodaryo.github.io/portfolio/
